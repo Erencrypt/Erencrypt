@@ -4,8 +4,6 @@
 
 I'm a tech enthusiast who loves learning new things and building useful software.
 
-About Me
-
 ##  About Me:
 <img align="right" src="https://raw.githubusercontent.com/Erencrypt/Erencrypt/main/Assets/work.gif" alt="work.gif" width="240" />
 
