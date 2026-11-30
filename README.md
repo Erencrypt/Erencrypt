@@ -62,4 +62,5 @@ I'm a tech enthusiast who loves learning new things and building useful software
 ![](https://github.com/Erencrypt/githubstats/blob/generated/languages.svg#gh-dark-mode-only)
 
 <hr/>
+
 ![snake gif](https://raw.githubusercontent.com/Erencrypt/Erencrypt/main/Assets/github-contribution-grid-snake-dark.svg)
